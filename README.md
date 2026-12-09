@@ -60,9 +60,9 @@ Hybrid means the app used a classical method and ML-KEM together, so someone wou
 | VPNs | Tailscale 1.106 | hybrid | hybrid-pq: hello 1,348 bytes, reply 1,196 bytes, with both ends on 1.106 |
 | VPNs | Cloudflare WARP | not measured | Cloudflare's statement: the app's tunnel uses post-quantum key agreement |
 | VPNs | NordVPN | not measured | NordVPN's statement (see sources) |
-| VPNs | Surfshark | not measured | Maker's statement |
+| VPNs | Surfshark | not measured | Surfshark's statement: post-quantum protection on WireGuard since January 2026, and a fully post-quantum WireGuard on iOS and macOS since October 2026 (see sources) |
 | VPNs | ExpressVPN | not measured | ExpressVPN's statement (see sources) |
-| VPNs | Proton VPN | not measured | Planned, no date given |
+| VPNs | Proton VPN | not measured | Planned, no date given: Proton VPN's April 2026 roadmap lists laying the groundwork for post-quantum encryption (see sources) |
 | Devices | NVIDIA Shield | classical | Its Android TV system offered only classical key exchanges for its online check with Google, and used X25519 |
 | Devices | TP-Link plugs | classical | RSA key exchange on TLS 1.2 |
 | Devices | Samsung appliances | classical | P-256 on TLS 1.2 |
@@ -290,6 +290,9 @@ VPNs
 - Cloudflare, WARP post-quantum, September 24, 2025: https://blog.cloudflare.com/post-quantum-warp
 - ExpressVPN, November 12, 2026: https://www.expressvpn.com/product-features/quantum-resistant-encryption
 - NordVPN, page dated December 7, 2026: https://nordvpn.com/blog/post-quantum-cryptography/
+- Surfshark, "Surfshark launches post-quantum protection on WireGuard", January 19, 2026: https://surfshark.com/blog/surfshark-launches-post-quantum-protection-on-wireguard
+- Surfshark, "Surfshark's WireGuard is now fully post-quantum secure", October 7, 2026 (iOS and macOS): https://surfshark.com/blog/post-quantum-secure-wireguard
+- Proton VPN, 2026 spring and summer roadmap, April 27, 2026 (groundwork for post-quantum encryption, no date): https://protonvpn.com/blog/2026-spring-summer-roadmap
 
 Devices
 - Samsung Newsroom, January 6, 2026 (post-quantum in some appliances with screens): https://news.samsung.com/uk/the-first-step-to-a-quantum-safe-future-with-samsung-knox
